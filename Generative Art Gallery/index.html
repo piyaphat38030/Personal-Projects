@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generative Art Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Generative Art Gallery</h1>
+            <p class="subtitle">Experimental math-meets-art. Refresh for new art!</p>
+        </header>
+        <main>
+            <div id="controls">
+                <label>Chaos: <input type="range" id="chaos-slider" min="1" max="10" value="5"></label>
+                <label>Density: <input type="range" id="density-slider" min="10" max="200" value="60"></label>
+                <label>Shape:
+                    <select id="shape-select">
+                        <option value="ellipse">Ellipse</option>
+                        <option value="rect">Rectangle</option>
+                        <option value="triangle">Triangle</option>
+                        <option value="mix">Mix</option>
+                    </select>
+                </label>
+                <label>Background:
+                    <input type="color" id="bg-color" value="#ffffff">
+                </label>
+                <label>Stroke Style:
+                    <select id="stroke-select">
+                        <option value="none">None</option>
+                        <option value="solid">Solid</option>
+                        <option value="dashed">Dashed</option>
+                    </select>
+                </label>
+                <label>Symmetry:
+                    <input type="checkbox" id="symmetry-toggle">
+                </label>
+                <label>Animate:
+                    <input type="checkbox" id="animate-toggle">
+                </label>
+                <label>Color Palette:
+                    <select id="palette-select">
+                        <option value="vivid">Vivid</option>
+                        <option value="pastel">Pastel</option>
+                        <option value="mono">Monochrome</option>
+                    </select>
+                </label>
+                <button id="download-btn">Download as PNG</button>
+            </div>
+            <div id="canvas-holder"></div>
+        </main>
+        <footer>
+            <p>&copy; 2026 Generative Art Gallery</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
